@@ -1,0 +1,55 @@
+# Uva
+
+> Uva es el sistema operativo con IA para tu empresa, hecho en Guayaquil, Ecuador, para empresas que venden, compran, producen y facturan al SRI. Lo que pasa en tu empresa se registra una vez y mueve todo lo demás. Une ventas, inventario, compras, cartera, bancos y contabilidad con facturación electrónica del SRI. Tiene un conector de IA (llamado MCP) que deja al asistente de IA de la empresa consultar y preparar trabajo en Uva, con los permisos del usuario. Pide confirmación antes de autorizar en el SRI, enviar correos o guardar asientos. Lo implementa su propio equipo.
+
+Empresa: UVACLOUD S.A.S., RUC 0993390062001. Av. Francisco de Orellana y Miguel H. Alcívar, local 4 PB, Edificio Las Cámaras, Guayaquil, Ecuador. Contacto: soporte@uvacloud.com. Fundadores: Juan Begué y Antonio Begué.
+
+## Producto
+
+- Módulo base (Administrativo): Ventas, Compras, Productos, Contactos, Facturación electrónica SRI, Contabilidad, ATS, Caja y bancos, Usuarios y permisos.
+- Inventario: Bodegas, kardex, lotes, conteos físicos y costo promedio.
+- POS: Punto de venta para tiendas y restaurantes, en Windows y Android, también sin internet.
+- Producción: Fórmulas y transformaciones con el costo real del producto terminado.
+- Logística: Despachos, recepciones, transportes y guías de remisión electrónicas.
+- Nómina: Roles de pago, décimos, liquidaciones, planilla del IESS y RDEP.
+- Comprobantes electrónicos autorizados en el SRI: factura, nota de crédito, retención y liquidación de compra. ATS generado desde el sistema.
+- Precio: implementación según módulos y tamaño de la operación, más una mensualidad que empieza cuando la implementación está entregada completa.
+- Clientes: HUMA, Dipping Cookies, Woda, Consuma, Credigestión, Kotta, Motir, Maorbus.
+
+## Páginas principales
+
+- [Inicio](https://uvacloud.com/): qué es Uva, módulos, IA conectada, implementación y preguntas frecuentes.
+- [Agenda una demo](https://uvacloud.com/demo/)
+- [Guías](https://uvacloud.com/recursos/)
+- [Precios: cómo cobramos](https://uvacloud.com/precios/)
+- [Datos y seguridad](https://uvacloud.com/seguridad/): cómo cuida Uva los datos y quién los puede ver.
+
+## Módulos
+
+- [Facturación electrónica](https://uvacloud.com/producto/facturacion-electronica/): Facturas, notas de crédito, retenciones y liquidaciones de compra autorizadas en el SRI desde la misma venta o compra, con contabilidad automática. ERP hecho en Ecuador.
+- [Inventario](https://uvacloud.com/producto/inventario/): Inventario por bodega y ubicación con kardex, lotes con vencimiento, conteos físicos, costo promedio ponderado, stock valorizado, código de barras y alertas de stock mínimo. ERP para empresas en Ecuador.
+- [Contabilidad e impuestos](https://uvacloud.com/producto/contabilidad-e-impuestos/): Contabilidad completa con diarios, mayor, balances y estado de resultados por centro de costo, más ATS y el borrador del formulario 104 con advertencias. ERP hecho en Ecuador.
+- [Bancos y cartera](https://uvacloud.com/producto/bancos-y-cartera/): Cuentas por cobrar con antigüedad, cobros, pagos a proveedores, conciliación bancaria, transferencias y flujo de caja en un ERP hecho para Ecuador.
+- [Nómina](https://uvacloud.com/producto/nomina/): Roles de pago, décimos, novedades, préstamos, planilla del IESS y RDEP en un ERP hecho en Ecuador, contabilizados en el mismo sistema.
+- [POS](https://uvacloud.com/producto/pos/): Punto de venta en Windows y Android que factura sin internet: código de barras y lector para tiendas; mesas, meseros, servicio y comandas para restaurantes. Cada caja descuenta inventario y genera su contabilidad. Hecho en Ecuador.
+- [Producción](https://uvacloud.com/producto/produccion/): Arma tus productos con fórmulas: al transformar insumos en producto terminado, Uva descuenta los insumos y calcula el costo real con el promedio ponderado. Hecho en Ecuador.
+- [Logística](https://uvacloud.com/producto/logistica/): Despachos y recepciones con su ciclo propio, transportes con transportista y placa, guías de remisión electrónicas autorizadas en el SRI y pedidos de reposición. Hecho en Ecuador.
+
+## Respuestas cortas
+
+- [¿Qué ERP sirve para la facturación electrónica del SRI en Ecuador?](https://uvacloud.com/preguntas/erp-facturacion-electronica-sri/): Qué debe hacer un ERP para facturar electrónicamente ante el SRI en Ecuador y qué revisar antes de elegir uno.
+- [¿Cuánto cuesta un ERP para una empresa en Ecuador?](https://uvacloud.com/preguntas/cuanto-cuesta-un-erp-en-ecuador/): De qué depende el precio de un ERP en Ecuador: implementación, mensualidad, módulos, migración y personalización.
+- [¿Cuándo debe una empresa pasar de Excel a un ERP?](https://uvacloud.com/preguntas/cuando-pasar-de-excel-a-un-erp/): Las señales de que una empresa en Ecuador ya necesita un ERP en lugar de hojas de cálculo.
+- [¿Qué sistema usar en una cafetería o pastelería que produce lo que vende?](https://uvacloud.com/preguntas/sistema-para-cafeterias-y-produccion-de-alimentos/): Qué necesita un negocio de alimentos con producción propia en Ecuador: punto de venta, recetas, inventario de insumos y costeo.
+
+## Guías
+
+- [Firma electrónica en Ecuador: cómo sacarla para facturar en el SRI (2026)](https://uvacloud.com/recursos/firma-electronica-ecuador.md): Qué firma electrónica necesitas para facturar en Ecuador: archivo .p12 con tu RUC, quién la emite, cuánto cuesta en el Banco Central y el Consejo de la Judicatura, y el paso a paso para sacarla en línea en 30 minutos.
+- [Cómo usar el Facturador del SRI: guía paso a paso (2026)](https://uvacloud.com/recursos/facturador-gratuito-sri.md): Aprende a usar el Facturador gratuito del SRI: requisitos, cómo emitir tu primera factura con capturas reales y qué hacer cuando ya no te alcanza.
+- [Control de inventarios: guía práctica para empresas con bodega (kardex, conteos y costeo)](https://uvacloud.com/recursos/control-de-inventarios.md): Cómo llevar el control de inventarios de una empresa con bodega en Ecuador: el kardex, los documentos que deben mover el stock, los conteos físicos, el costo promedio ponderado con un ejemplo y cómo cuadrar la bodega con la contabilidad.
+- [ATS del SRI 2026: qué es, quién lo presenta y por qué te lo rechazan](https://uvacloud.com/recursos/ats-anexo-transaccional-simplificado.md): Quién está obligado al ATS en 2026, cuándo se presenta, qué lleva y los errores de cuadre más comunes que hacen que el SRI lo rechace.
+- [Fechas del SRI 2026 por noveno dígito: ¿cuándo me toca declarar?](https://uvacloud.com/recursos/fechas-declaracion-sri-2026-noveno-digito.md): Busca tu noveno dígito y mira tu fecha de cada mes de 2026, ya corrida por fines de semana y feriados. IVA, retenciones y renta en una sola tabla.
+- [Calendario tributario 2026 Ecuador (SRI): fechas y obligaciones](https://uvacloud.com/recursos/calendario-tributario-ecuador.md): Qué declaras y cuándo en 2026: IVA, retenciones, renta y ATS según el noveno dígito de tu RUC, con el calendario del año en imagen para descargar.
+- [Multas del SRI por declarar tarde: cómo calcularlas (con ejemplos)](https://uvacloud.com/recursos/multas-sri-declaracion-tardia.md): ¿Te pasaste de la fecha? Calcula tu multa: 3% del impuesto por mes, o 0.1% de tus ingresos si no hubo impuesto, más intereses. Paso a paso y cómo evitarla.
+- [RIMPE 2026: ¿negocio popular o emprendedor? Cómo saber cuál eres](https://uvacloud.com/recursos/rimpe-emprendedor-negocio-popular.md): Límites, cuota fija o tabla progresiva, notas de venta o factura: las diferencias entre las dos categorías del RIMPE y cómo saber en cuál estás.
+- [5 señales de que tu empresa ya no cabe en Excel](https://uvacloud.com/recursos/tu-empresa-ya-no-cabe-en-excel.md): Excel es la mejor herramienta para empezar un negocio, y una de las peores para hacerlo crecer. Estas son las 5 señales de que llegó el momento de sistematizar tu empresa.
